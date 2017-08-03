@@ -7,7 +7,7 @@ To utilize the indexing services of holodex, the consumer application has to inc
  * What would be provided to the application from holodex ?
    A zome named "holodex" will be added to the DNA along with the corresponding file holodex.js.
    Below are the functions which need to be called :
-   ### indexObject <object>
+   ### indexObject \<object\>
    This function takes input of json object which is of format : {content:<string>Content to be indexed,objHash:Hash of 
    the object which is being indexed}
    The function return the hash of the object that was indexed upon successful indexing.
