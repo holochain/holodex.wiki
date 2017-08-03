@@ -4,7 +4,7 @@ Holodex is an indexing application(Holochain helper application) that is used by
 
 To utilize the indexing services of holodex, the consumer application has to include specifications:
 
- * What would be provided to the application from holodex ?
+ * ## What would be provided to the application from holodex ?
    A zome named "holodex" will be added to the DNA along with the corresponding file holodex.js.
    Below are the functions which need to be called :
    ### indexObject \<object\>
@@ -16,7 +16,7 @@ To utilize the indexing services of holodex, the consumer application has to inc
    This function takes a string of words to be searched as input and returns a list of objects(hash) which contain the 
    searched words.
    
- * What the consumer application needs to include to use the holodex zome ?
+ * ## What the consumer application needs to include to use the holodex zome ?
    Provide input to variable volunteerNode to specify whether the current nodes wants to serve as an index node or not.
    * For index nodes : VolunteerNode = true
    * For non index nodes : VolunteerNode = false
