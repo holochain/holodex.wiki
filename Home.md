@@ -1,10 +1,10 @@
-# Welcome to the holodex wiki !
+# Welcome to the  !
 
 Holodex is an indexing application(Holochain helper application) that is used by other HC applications for creating index and for performing searches.
 
 To utilize the indexing services of holodex, the consumer application has to include specifications:
 
- * ## What would be provided to the application from holodex ?
+ * ## What would be provided to the consumer application from holodex ?
    A zome named "holodex" will be added to the DNA along with the corresponding file holodex.js.
    
    Below are the functions which need to be called :
