@@ -1,4 +1,4 @@
-# Welcome to the !
+# Welcome to the holodex wiki!
 
 Holodex is an indexing application(Holochain helper application) that is used by other HC applications for creating index and for performing searches.
 
