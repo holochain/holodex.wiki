@@ -1,4 +1,4 @@
-# Welcome to the holodex wiki!
+# Welcome to the !
 
 Holodex is an indexing application(Holochain helper application) that is used by other HC applications for creating index and for performing searches.
 
@@ -22,5 +22,6 @@ To utilize the indexing services of holodex, the consumer application has to inc
    Provide input to variable volunteerNode to specify whether the current nodes wants to serve as an index node or not.
    * For index nodes : VolunteerNode = true
    * For non index nodes : VolunteerNode = false
+   
    Call the index and search functions where required. 
 
