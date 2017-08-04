@@ -9,8 +9,9 @@ To utilize the indexing services of holodex, the consumer application has to inc
    
    Below are the functions which need to be called :
    ### indexObject \<object\>
-   This function takes input of json object of format : {content:\<string\>Content to be indexed,objHash:Hash of 
+   This function takes input of json object of format : ***{content:\<string\>Content to be indexed,objHash:Hash of 
    the object which is being indexed}
+   
    The function return the hash of the object that was indexed upon successful indexing.
 
    ### searchContent \<string\>
