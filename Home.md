@@ -19,7 +19,7 @@ To utilize the indexing services of holodex, the consumer application has to inc
    searched words.
    
  * ## What the consumer application needs to include to use the holodex zome ?
-   Provide input to entry VolunteerNode (which is a part of the holodex zome) to specify whether the current nodes wants to serve as an index node or not.
+   Provide input to entry VolunteerNode (which is a part of the holodex zome) to specify whether the current node wants to serve as an index node or not.
    * For index nodes : VolunteerNode = true
    * For non index nodes : VolunteerNode = false
    
